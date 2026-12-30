@@ -1,4 +1,4 @@
-# Gerald Tamasi
+# Gerald Andrei Tamasi
 
 Senior frontend engineer and tech lead in Gijón, Spain. I build storefronts for brands and agencies, headless or on Shopify.
 
